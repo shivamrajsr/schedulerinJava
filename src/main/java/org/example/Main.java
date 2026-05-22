@@ -3,7 +3,7 @@ package org.example;
 import java.util.ArrayList;
 
 public class Main {
-    public static void main(String[] args) {
+    public static void main(String[] args){
 
         System.out.println("Hello world!");
 
@@ -16,7 +16,6 @@ public class Main {
         scheduler.addTask(2000, "washing");
         scheduler.start();
         System.out.println("completed");
-
 
     }
 }
